@@ -1,0 +1,22 @@
+.env
+*.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Data and model artifacts (link to the source instead)
+**/data/raw/*
+**/data/processed/*
+!**/data/raw/.gitkeep
+!**/data/processed/.gitkeep
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# Editor temp files
+.~lock.*
