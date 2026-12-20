@@ -17,7 +17,7 @@ The model learns from examples that already have the right answer (a label), the
 | [Diabetes Prediction](diabetes-prediction) | Classification | 7 classifiers, GridSearchCV, imbalance handling | Done |
 | [Customer Churn](customer-churn) | Classification | Logistic regression from scratch | Done |
 | [Heart Failure Prediction](heart-failure) | Classification | SVM, KNN, logistic regression | Done |
-| AirBnb Rental Prices | Regression | Linear regression, outlier analysis | Planned |
+| [AirBnb Rental Prices](airbnb-rental-prices) | Regression | Linear regression, outlier analysis | Done |
 
 ## Project ideas
 

@@ -19,6 +19,7 @@ Hands-on machine learning projects organized by type of learning. Every project 
 | 2 | [Diabetes Prediction](01-supervised/diabetes-prediction) | Supervised | 7 classifiers, GridSearchCV | 77.9% accuracy (KNN) vs 65.1% baseline |
 | 3 | [Customer Churn](01-supervised/customer-churn) | Supervised | Logistic regression from scratch | 88.9% accuracy vs 83.3% baseline |
 | 4 | [Heart Failure Prediction](01-supervised/heart-failure) | Supervised | SVM, KNN, logistic regression | 84.4% accuracy (Logistic Regression) vs 66.7% baseline |
+| 5 | [AirBnb Rental Prices](01-supervised/airbnb-rental-prices) | Supervised (regression) | Linear regression | R² 0.14 vs 0 baseline |
 
 ## Repo layout
 
@@ -66,4 +67,4 @@ jupyter lab
 
 ## Credits
 
-The Titanic, Diabetes, Customer Churn, and Heart Failure projects are based on [tkarim45/Beginner-Data-Science-Projects](https://github.com/tkarim45/Beginner-Data-Science-Projects) (MIT License).
+The Titanic, Diabetes, Customer Churn, Heart Failure, and AirBnb Rental Prices projects are based on [tkarim45/Beginner-Data-Science-Projects](https://github.com/tkarim45/Beginner-Data-Science-Projects) (MIT License).
