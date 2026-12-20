@@ -17,6 +17,7 @@ Hands-on machine learning projects organized by type of learning. Every project 
 |---|---------|-------|---------------|--------|
 | 1 | [Titanic Survival](01-supervised/titanic-survival) | Supervised | 7 classifiers, GridSearchCV | 83.8% accuracy (Logistic Regression) vs 61.6% baseline |
 | 2 | [Diabetes Prediction](01-supervised/diabetes-prediction) | Supervised | 7 classifiers, GridSearchCV | 77.9% accuracy (KNN) vs 65.1% baseline |
+| 3 | [Customer Churn](01-supervised/customer-churn) | Supervised | Logistic regression from scratch | 88.9% accuracy vs 83.3% baseline |
 
 ## Repo layout
 
@@ -64,4 +65,4 @@ jupyter lab
 
 ## Credits
 
-The Titanic and Diabetes projects are based on [tkarim45/Beginner-Data-Science-Projects](https://github.com/tkarim45/Beginner-Data-Science-Projects) (MIT License).
+The Titanic, Diabetes, and Customer Churn projects are based on [tkarim45/Beginner-Data-Science-Projects](https://github.com/tkarim45/Beginner-Data-Science-Projects) (MIT License).

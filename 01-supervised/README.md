@@ -15,7 +15,7 @@ The model learns from examples that already have the right answer (a label), the
 |---------|------|-----------|--------|
 | [Titanic Survival](titanic-survival) | Classification | 7 classifiers, GridSearchCV, feature engineering | Done |
 | [Diabetes Prediction](diabetes-prediction) | Classification | 7 classifiers, GridSearchCV, imbalance handling | Done |
-| Customer Churn | Classification | Logistic regression from scratch | Planned |
+| [Customer Churn](customer-churn) | Classification | Logistic regression from scratch | Done |
 | Heart Failure Prediction | Classification | Logistic regression | Planned |
 | AirBnb Rental Prices | Regression | Linear regression, outlier analysis | Planned |
 
