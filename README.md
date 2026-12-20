@@ -6,7 +6,7 @@ Hands-on machine learning projects organized by type of learning. Every project 
 
 | Folder | What it covers | Status |
 |--------|----------------|--------|
-| [01-supervised](01-supervised) | Learning from labeled examples: classification and regression | Planned |
+| [01-supervised](01-supervised) | Learning from labeled examples: classification and regression | In progress |
 | [02-unsupervised](02-unsupervised) | Finding structure without labels: clustering, anomaly detection, dimensionality reduction | Planned |
 | [03-deep-learning](03-deep-learning) | Neural networks: CNNs, LSTMs, autoencoders | Planned |
 | [04-reinforcement-learning](04-reinforcement-learning) | Agents that learn by trial and reward | Planned |
@@ -15,7 +15,8 @@ Hands-on machine learning projects organized by type of learning. Every project 
 
 | # | Project | Track | Key technique | Result |
 |---|---------|-------|---------------|--------|
-| - | Coming soon | - | - | - |
+| 1 | [Titanic Survival](01-supervised/titanic-survival) | Supervised | 7 classifiers, GridSearchCV | 83.8% accuracy (Logistic Regression) vs 61.6% baseline |
+| 2 | [Diabetes Prediction](01-supervised/diabetes-prediction) | Supervised | 7 classifiers, GridSearchCV | 77.9% accuracy (KNN) vs 65.1% baseline |
 
 ## Repo layout
 
@@ -60,3 +61,7 @@ jupyter lab
 - Never commit API keys or passwords. Use a `.env` file (git-ignored).
 - Do not commit large datasets. Link to the source instead.
 - Number notebooks in the order they should be run.
+
+## Credits
+
+The Titanic and Diabetes projects are based on [tkarim45/Beginner-Data-Science-Projects](https://github.com/tkarim45/Beginner-Data-Science-Projects) (MIT License).

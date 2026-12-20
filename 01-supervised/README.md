@@ -9,15 +9,18 @@ The model learns from examples that already have the right answer (a label), the
 - Train/test split, cross-validation, and baselines
 - Metrics: accuracy, precision, recall, F1, ROC-AUC, RMSE
 
+## Projects
+
+| Project | Type | Technique | Status |
+|---------|------|-----------|--------|
+| [Titanic Survival](titanic-survival) | Classification | 7 classifiers, GridSearchCV, feature engineering | Done |
+| [Diabetes Prediction](diabetes-prediction) | Classification | 7 classifiers, GridSearchCV, imbalance handling | Done |
+| Customer Churn | Classification | Logistic regression from scratch | Planned |
+| Heart Failure Prediction | Classification | Logistic regression | Planned |
+| AirBnb Rental Prices | Regression | Linear regression, outlier analysis | Planned |
+
 ## Project ideas
 
 - Phishing URL classifier
 - Malware or benign file classification from extracted features
-- Customer churn prediction
-- Price prediction (regression)
-
-## Projects
-
-| Project | Technique | Status |
-|---------|-----------|--------|
-| TBD | TBD | Planned |
+- Network intrusion detection (classification)
